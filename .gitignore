@@ -2,3 +2,12 @@
 .emotionthing/
 .idea/
 *.wav
+.emotionthing/
+__pycache__/
+*.pyc
+*.keras
+*.h5
+*.onnx
+*.safetensors
+.cache/
+.env

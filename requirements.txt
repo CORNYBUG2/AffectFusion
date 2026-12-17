@@ -1,9 +1,6 @@
-flask
-tensorflow
-numpy
-pillow
-librosa
-soundfile
-scikit-learn
-opencv-python-headless
-gunicorn
+hsemotion-onnx==0.3.1
+onnxruntime==1.23.2
+opencv-python==4.14.0.94
+numpy==2.0.2
+sounddevice==0.5.6
+transformers[torch]
