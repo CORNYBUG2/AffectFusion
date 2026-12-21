@@ -1,13 +1,27 @@
-.emothing/
+# Virtual environment
 .emotionthing/
-.idea/
-*.wav
-.emotionthing/
-__pycache__/
-*.pyc
-*.keras
-*.h5
-*.onnx
-*.safetensors
-.cache/
+.venv/
+venv/
+
+# Secrets & environment
 .env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE / editor / agent state
+.idea/
+.vscode/
+.github/modernize/
+
+# Local test artifacts & model caches
+*.wav
+models/
+'
+
+# OS junk
+Thumbs.db
+.DS_Store
